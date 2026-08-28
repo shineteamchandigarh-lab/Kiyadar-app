@@ -1,0 +1,6 @@
+{
+  "name": "किरायदार (Kirayadar) - Indian Rent Management & e-Stamp Portal",
+  "description": "Modern, premium, Indian-themed rental management app named किरायदार with e-Stamp lease agreements, Aadhaar e-Sign, 1₹ revenue receipts, and zero-fee UPI payments. Powered by Summi Gambhir Corporation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

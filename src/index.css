@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-hindi: 'Noto Sans Devanagari', 'Yantramanav', sans-serif;
+    --font-heading-hindi: 'Rozha One', 'Noto Sans Devanagari', serif;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', system-ui, sans-serif;
+    background-color: #FFFDF9;
+    color: #1E293B;
+  }
+}
+
+/* Indian cultural styling classes */
+.font-devanagari {
+  font-family: 'Noto Sans Devanagari', 'Yantramanav', sans-serif;
+}
+
+.font-heading-hindi {
+  font-family: 'Rozha One', 'Noto Sans Devanagari', serif;
+}
+
+/* Authentic Indian 1-Rupee Revenue Stamp */
+.revenue-stamp {
+  position: relative;
+  background: radial-gradient(circle, #fbf7ee 60%, #eedcc5 100%);
+  border: 2px dashed #92400e;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+.revenue-stamp::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: -10%;
+  width: 120%;
+  height: 2px;
+  background: rgba(30, 41, 59, 0.6);
+  transform: rotate(-25deg);
+  pointer-events: none;
+}
+
+/* Government E-Stamp Border Styling */
+.estamp-border {
+  border: 4px double #1E3A8A;
+  background-color: #FAFAFA;
+}
+
+/* Subtle Rangoli / Mandala Watermark */
+.bg-mandala-pattern {
+  background-image: radial-gradient(#d97706 0.75px, transparent 0.75px), radial-gradient(#d97706 0.75px, #FFFDF9 0.75px);
+  background-size: 30px 30px;
+  background-position: 0 0, 15px 15px;
+  background-color: #FFFDF9;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f8fafc;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Print Optimization for Rent Agreement and Receipts */
+@media print {
+  body {
+    background: white !important;
+  }
+  header, footer, nav, button:not(.print-include) {
+    display: none !important;
+  }
+  .print-area {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    border: 1px solid #ccc !important;
+  }
+}
